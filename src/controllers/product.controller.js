@@ -171,7 +171,7 @@ export const updateProductWithImage = async (req, res) => {
             name: req.body.name,
             price: req.body.price,
             quantity: req.body.quantity,
-            image: req.body.image, //URL de la NUEVA imagen ya en cloudinary
+            image: req.urlImage,
             user: req.user.id
         });
 
